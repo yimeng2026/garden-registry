@@ -1,0 +1,103 @@
+{
+ "description": "千界花园公开证据链：把 DOI/commit/CI/issue/审计 记录成机器可验证对象",
+ "version": "1.0.0",
+ "generated_at": "2026-12-11",
+ "anchors": {
+  "zenodo": [
+   {
+    "doi": "10.5281/zenodo.25033883",
+    "kind": "erratum-v1.9",
+    "claims": [
+     "TOE-SYLVA sorry 修正为 571（代码区）",
+     "axiom 修正为 260"
+    ]
+   },
+   {
+    "doi": "10.5281/zenodo.25056975",
+    "kind": "release-v1.11",
+    "claims": [
+     "null-registry 与 gatekeeper 落地"
+    ]
+   },
+   {
+    "doi": "10.5281/zenodo.25057130",
+    "kind": "null-registry",
+    "claims": [
+     "首个 null 登记 FLORA 公开"
+    ]
+   }
+  ],
+  "commits": [
+   {
+    "repo": "yimeng2026/TOE-SYLVA",
+    "sha": "dfc8b037475d0487c2966b3afd03f0c473cb9f10",
+    "assertion": "22,453 .lean / 571 code-region sorry / 260 axiom / 0 opaque / 200 admit"
+   },
+   {
+    "repo": "mrdouglasny/seiberg-witten",
+    "sha": "57293619a0d508fb8d46a40aadcf8954b53bdd3e",
+    "assertion": "Apache-2.0 / 32 .lean / 9,293 lines / 0 sorry in code / 8 axioms / #print axioms x103"
+   },
+   {
+    "repo": "leanprover-community/mathlib4",
+    "sha": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+    "assertion": "Mathlib v4.29.0 / 7,871 files / 167,964 declarations"
+   }
+  ],
+  "github_issues": [
+   {
+    "repo": "TOE-SYLVA",
+    "num": 40,
+    "topic": "SID-F6 (260 axioms)"
+   },
+   {
+    "repo": "TOE-SYLVA",
+    "num": 41,
+    "topic": "SID-F7 (571 sorry + never built)"
+   },
+   {
+    "repo": "TOE-SYLVA",
+    "num": 42,
+    "topic": "object look-alike corrections"
+   },
+   {
+    "repo": "TOE-SYLVA",
+    "num": 43,
+    "topic": "duplicate copies governance"
+   }
+  ],
+  "merges": [
+   {
+    "repo": "evidence-schema",
+    "pr": 57,
+    "topic": "axiom 260 修正合并"
+   },
+   {
+    "repo": "sylva-compile-baseline",
+    "pr": 9,
+    "topic": "docs/33/34/36 落地"
+   }
+  ],
+  "audits": [
+   {
+    "date": "2026-12-10",
+    "clean": 26,
+    "audited": 26,
+    "tool": "garden-meta-audit v1"
+   },
+   {
+    "date": "2026-12-11",
+    "clean": 34,
+    "audited": 34,
+    "tool": "garden-meta-audit v2"
+   }
+  ]
+ },
+ "verification": {
+  "commits": "sha256 of tarball reproducible via GitHub codeload /api/repos/.../tarball",
+  "issues": "GET /repos/.../issues/{num} returns 200 with matching title",
+  "zenodo": "GET /api/records/{id} returns the DOI metadata",
+  "audits": "records/YYYY-MM-DD.json stored in garden-meta-audit"
+ },
+ "falsification": "任何一条锚点若不可验证即整链断裂；本仓 CI 应定期复跑"
+}
