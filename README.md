@@ -41,3 +41,17 @@
 ---
 
 **跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+
+## 外部存档 DOI（与 docs/真实链接图.md 同步；2026-12-12 核对自 Zenodo 实取清单）
+
+| 记录 | concept DOI（永久） | 当前最新版 |
+|---|---|---|
+| TOE-SYLVA 旗舰 | 10.5281/zenodo.24777433 | 24777434 |
+| MCIA | 10.5281/zenodo.24890162 | 24890163 |
+| VEA | 10.5281/zenodo.24921972 | 24942211 |
+| SVA | 10.5281/zenodo.24940147 | 24942434 |
+| RIA 总纲 | 10.5281/zenodo.24912321 | v1.11 = 25056975 |
+| VCIA | 10.5281/zenodo.24977983 | v1.1 = 24989486 |
+| Null-registry | 10.5281/zenodo.25057129 | 25057130 |
+| 预印本《When the Auditor Is Wrong》 | 10.5281/zenodo.25078290 | v4 = 25091484 |
+| **Bloom 母带音频存档** | **10.5281/zenodo.25119733** | **v2 = 25124190**（CC BY-NC 4.0，27 文件 1.02GB） |
